@@ -12,13 +12,13 @@
 <i>Move between months, jump to a date and add events to any day.</i></p>
 
 <p align="center">
-  <a href="#-quickstart"><b>💻 Quickstart</b></a> |
-  <a href="#-features"><b>✨ Features</b></a>
+  <a href="#quickstart"><b>Quickstart</b></a> |
+  <a href="#features"><b>Features</b></a>
 </p>
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## ✨ Features
+## Features
 
 | Feature | What it does |
 |---|---|
@@ -27,9 +27,9 @@
 | **Today** | One click back to today |
 | **Events** | Add an event with a name and time to a day |
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## 💻 Quickstart
+## Quickstart
 
 ```bash
 git clone https://github.com/patelhashilkumar/campus-calendar.git
@@ -39,9 +39,9 @@ cd campus-calendar
 
 Open `index.html.html` in your browser.
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## 🗂️ Repository
+## Repository
 
 ```text
 index.html.html   page
